@@ -17,6 +17,7 @@ Copy your MangaDex follows and reading statuses between accounts with a local JS
 5. Refresh and verify your library. If interrupted, import the same backup again. Existing follows and statuses are skipped.
 
 DexShift leaves the source account unchanged. It does not copy chapter history, ratings or custom lists. Each new follow and each missing status takes a separate request. Allow about 18 minutes per 1,000 changes, plus time for retries.
+After you're done with the transfer, feel free to disable the script through Tampermonkey.
 
 ## Privacy
 
