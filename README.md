@@ -27,4 +27,7 @@ DexShift uses your signed-in MangaDex session to contact the MangaDex API. The b
 
 If MangaDex asks for verification, refresh the site, complete any check and open your library before retrying. Changes to MangaDex authentication or API behavior may affect compatibility.
 
+## Development
+DexShift was developed using ChatGPT for code generation, with human-directed feature design, testing, and debugging.
+
 Independent project, unaffiliated with MangaDex. See [MIT license](./LICENSE).
